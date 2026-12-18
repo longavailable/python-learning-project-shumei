@@ -21,6 +21,7 @@ print(age3, type(age3))
 
 print(age3 + 20)
 
+# %%
 age = eval(input('请输入您的年龄：'))
 print(age, type(age))
 

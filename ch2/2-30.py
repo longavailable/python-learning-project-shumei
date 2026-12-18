@@ -9,10 +9,12 @@ str1 = '学然后知不足，教然后知之困。知不足，然后能自反也
 
 str2 = "Knowledge advances by steps and not by leaps."
 
-print(len(str1), str1.count('知'), str1.count('知', 0, 10))
+print(len(str1))
+print(str1.count('知'), str1.count('知', 0, 10), str1.count('知了'))
 
-print(len(str2), str2.count('o'), str2.count('o', 0, 10))
+print(len(str2), str2.count('o'), str2.count('o', -12))
 
+#%%
 # 大小写转换
 
 str1 = 'patience and application will carry us through.'
